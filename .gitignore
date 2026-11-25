@@ -1,0 +1,23 @@
+# The data is the FairCLIP (Harvard-FairVLMed) dataset that contains notes which are licensed for non-commercial research 
+#     use request has to be obtained from the original source 
+data/
+*.csv.gz
+Problem-2_*/
+# per-note predictions and the error-analysis table contain row-level data and note text
+results/preds/
+results/tables/worst10_errors.csv
+
+
+# Python and some tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+models/
+*.pt
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+setting,seeds,auc,auc_asian,auc_black,auc_white,es_auc,auc_gap,sensitivity,specificity
+Baseline (unweighted),3,0.877 ± 0.004,0.939 ± 0.006,0.908 ± 0.004,0.865 ± 0.005,0.794 ± 0.012,0.075 ± 0.011,0.837 ± 0.065,0.728 ± 0.070
+Group re-weighted,3,0.870 ± 0.003,0.938 ± 0.004,0.906 ± 0.001,0.856 ± 0.003,0.778 ± 0.006,0.082 ± 0.005,0.876 ± 0.024,0.682 ± 0.014

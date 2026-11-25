@@ -1,0 +1,3 @@
+train/test pseudo-id overlap (age|gender|race|ethnicity): 488 of 1902 test ids (ages have 2 decimals, so many matches are coincidental; not a reliable patient id)
+identical note text in both train and test: 13
+label balance train/val/test: train=0.505, val=0.490, test=0.511
