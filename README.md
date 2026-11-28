@@ -1,6 +1,6 @@
 # Glaucoma Detection from Clinical Notes
 
-So, I sat this past weekend, trying to detect glaucoma from free-text ophthalmology notes in the **FairCLIP** dataset (Harvard-FairVLMed). I was inspired to do this project for a class (Data Mining, CSCE 566 at UL Lafayette) with Dr. Min Shi. Given that Dr. Min Shi was one of the authors of this dataset, I spent a lot of time making sure I get my analysis right. The goal of this project is to compare models in predicting glaucoma from the clinicians' notes. Below, I've reported results: overall AUC, sensitivity, specificity, and AUC for Asian, Black and White patients.
+So, I sat down last week to work on a class project: trying to detect glaucoma from free-text ophthalmology notes in the **FairCLIP** dataset (Harvard-FairVLMed). I was inspired to do this project for a class (Data Mining, CSCE 566 at UL Lafayette) with Dr. Min Shi. Given that Dr. Min Shi was one of the authors of this dataset, I spent a lot of time making sure I get my analysis right. The goal of this project is to compare models in predicting glaucoma from the clinicians' notes. Below, I've reported results: overall AUC, sensitivity, specificity, and AUC for Asian, Black and White patients.
 
 Following models are compared: 1D-CNN, Transformer, Bidirectional GRU, Bidirectional LSTM, and TF-IDF with Logistic Regression
 
