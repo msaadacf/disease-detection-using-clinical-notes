@@ -14,7 +14,11 @@ All of these models are trained from scratch on my laptop's CPU. I trained every
 - **Race gap on raw notes:** AUC is around 0.94 for Asian, 0.91 for Black and 0.87 for White patients, for all 4 models that are tied. On GPT-4 summaries, the per-race AUCs are almost equal (all about 0.80), but only because every group does worse. It may also be because the GPT-4 summaries are build to be slightly less biased toward one race or another. 
 - A small Transformer trained from scratch is the weakest and slowest model: 10000 written notes seem to be not enough to train self-attention without pretraining.
 
-For detailed results, please refer to the report [`report/Glaucoma_Detection.docx`](report/Glaucoma_Detection.docx).
+<img width="2559" height="1259" alt="required_metrics_note_vs_summary" src="https://github.com/user-attachments/assets/23d4caab-c2b4-4210-a596-a3603d6b1626" />
+
+<img width="2431" height="1023" alt="metrics_heatmap" src="https://github.com/user-attachments/assets/be3085bd-524c-463f-9355-a05ead426802" />
+
+For detailed results and commentary, please refer to the report [`report/Glaucoma_Detection.docx`](report/Glaucoma_Detection.docx).
 
 For a brief overview of the results, refer to my visualizations and brief commentary in the notebook [`notebooks/results_overview.ipynb`](notebooks/results_overview.ipynb).
 
